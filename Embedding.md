@@ -5,6 +5,10 @@
 ## Eample
 
 ```python
+from discord import Embed, Member
+```
+
+```python
 @commands.command(name='userinfo', brief='Userinfo', help='get info for user')
 @commands.is_owner()
 async def user_info(self, ctx, target: Optional[Member]):
