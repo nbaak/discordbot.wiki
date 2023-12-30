@@ -1,5 +1,5 @@
 # Christmas Module
-The Christmas Module is a funny experiment to learn more about the Discord.py API.
+The [Christmas Module](https://github.com/nbaak/discordbot/blob/master/src/cogs/christmas_module.py) is a funny experiment to learn more about the Discord.py API.
 
 The Module should count down the days to next Christmas in a Channel.
 
