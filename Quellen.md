@@ -6,3 +6,4 @@ Sources that I used:
 - [Message to specific Channel](https://stackoverflow.com/questions/59255799/trying-to-send-a-message-to-a-specific-channel-using-discord-py-rewrite-and-it-i)
 - [Slash Commands in cogs](https://stackoverflow.com/questions/75453339/discord-py-slash-command-in-cogs)
 - [App Commands](https://github.com/Rapptz/discord.py/blob/master/examples/app_commands/basic.py)
+- [Permissions](https://discordpy.readthedocs.io/en/stable/api.html#discord.Permissions)
