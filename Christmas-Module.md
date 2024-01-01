@@ -3,6 +3,15 @@ The [Christmas Module](https://github.com/nbaak/discordbot/blob/master/src/cogs/
 
 The Module should count down the days to next Christmas in a Channel.
 
+## Channel
+At first I thought it might be a nice idea if the bot creates and manages it's own channel. This idea is maybe just a little annoying for all the human users, so I decided it is better if we tell the bot where it should post the Christmas Countdown.
+
+Now we have an Administrator Slash-Command **/setchristmaschannel**:
+
+```text
+/setchristmaschannel <channel:Optional>
+```
+
 ## Tasks
 To Count down, I use the [tasks](https://discordpy.readthedocs.io/en/v2.3.2/ext/tasks/index.html?highlight=tasks) component of discord.ext.
 
