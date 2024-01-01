@@ -12,6 +12,8 @@ Now we have an Administrator Slash-Command **/setchristmaschannel**:
 /setchristmaschannel <channel:Optional>
 ```
 
+The Bot will manage the channels in a Dictionary {guild_id: channel_id}. Every time the daily Trigger runs it checks all the entries in this Dictionary and sends Messages if there are some.
+
 ## Tasks
 To Count down, I use the [tasks](https://discordpy.readthedocs.io/en/v2.3.2/ext/tasks/index.html?highlight=tasks) component of discord.ext.
 
