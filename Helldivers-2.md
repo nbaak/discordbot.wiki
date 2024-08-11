@@ -3,3 +3,4 @@
 - Api: https://api.helldivers2.dev/
 - Example: https://api.helldivers2.dev/api/v1/planets
 - Documentation: https://helldivers-2.github.io/api/docs/openapi/swagger-ui.html
+- Hellhub: https://www.postman.com/hellhub/workspace/helldivers-2/collection/33840175-bdd6c32e-63d7-4a15-a99d-0c21a2d91786
