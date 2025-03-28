@@ -1,6 +1,7 @@
 # Helldivers 2 Api
 
 - Api helldivers2.dev: https://api.helldivers2.dev/
+- Api on Github: https://github.com/helldivers-2/api
 - Api: diveharder.com: https://api.diveharder.com/v1/all
 - Example: https://api.helldivers2.dev/api/v1/assignments/
 - Documentation: https://helldivers-2.github.io/api/docs/openapi/swagger-ui.html
